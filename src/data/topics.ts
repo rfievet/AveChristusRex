@@ -2,6 +2,7 @@ import type { TopicMeta } from './types'
 import jesusIsGod from './content/jesus-is-god'
 import objections from './content/objections'
 import jwCritique from './content/jw-critique'
+import eucharist from './content/eucharist'
 import sources from './content/sources'
 
 // Ordered topic registry. This is the single place the site is extended:
@@ -77,7 +78,9 @@ export const topics: TopicMeta[] = [
       en: 'Christ truly present — body, blood, soul, and divinity — in the Eucharist.',
       fr: "Le Christ vraiment présent — corps, sang, âme et divinité — dans l'Eucharistie.",
     },
-    status: 'coming-soon',
+    status: 'live',
+    accent: 'gold',
+    loadContent: (locale) => eucharist[locale] ?? eucharist.en,
   },
   {
     id: 'papacy',
